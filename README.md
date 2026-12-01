@@ -165,6 +165,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3870-count-commas-in-range](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/3870-count-commas-in-range) |
 ## Divide and Conquer
 |  |
@@ -175,6 +176,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0392-is-subsequence) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/3857-minimum-cost-to-split-into-ones) |
 ## Sorting
 |  |
 | ------- |
