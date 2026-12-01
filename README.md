@@ -107,6 +107,7 @@
 | [2090-k-radius-subarray-averages](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2090-k-radius-subarray-averages) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Matrix
 |  |
@@ -178,6 +179,7 @@
 | [0242-valid-anagram](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Quicksort
 |  |
 | ------- |
@@ -192,6 +194,7 @@
 | [0011-container-with-most-water](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0409-longest-palindrome) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Stack
 |  |
 | ------- |
