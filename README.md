@@ -36,6 +36,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Sliding Window
 |  |
@@ -109,6 +110,7 @@
 | [2090-k-radius-subarray-averages](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2090-k-radius-subarray-averages) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Matrix
@@ -157,6 +159,7 @@
 | [1109-corporate-flight-bookings](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1109-corporate-flight-bookings) |
 | [1732-find-the-highest-altitude](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Math
 |  |
 | ------- |
