@@ -12,6 +12,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0567-permutation-in-string) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
@@ -95,6 +96,7 @@
 | [1109-corporate-flight-bookings](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1109-corporate-flight-bookings) |
 | [1260-shift-2d-grid](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1260-shift-2d-grid) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1550-three-consecutive-odds](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1572-matrix-diagonal-sum) |
@@ -221,6 +223,7 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0622-design-circular-queue) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
