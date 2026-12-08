@@ -80,6 +80,7 @@
 | [0054-spiral-matrix](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -134,6 +135,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0078-subsets) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
@@ -237,4 +239,8 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0622-design-circular-queue) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
