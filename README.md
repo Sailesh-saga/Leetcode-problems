@@ -109,6 +109,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2090-k-radius-subarray-averages](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2090-k-radius-subarray-averages) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2256-minimum-average-difference](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2275-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -159,6 +160,7 @@
 | [1109-corporate-flight-bookings](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1109-corporate-flight-bookings) |
 | [1732-find-the-highest-altitude](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Sailesh-saga/Leetcode-problems/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Math
 |  |
